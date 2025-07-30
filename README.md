@@ -1,16 +1,20 @@
-## Hi there 👋
+<!--ver 0.1.0 -->
+## Name's Tomi 🙋‍♂️
 
+- 💀 trying to survive Agile<br/>
+- 🎓 learning Svelte atm<br/>
+- 📫 How to reach me: [mail](mailto:dev@vsetecka.sk) || [signal](https://signal.me/#eu/YIruMSMUzADdUntEhpWwtpLtaR5QZC2jE1OfIxmbLTH0VsQ8AxdLWJIQXW1-urbr) <br/>
+
+*more coming soon...*
 <!--
-**baarneeyy/baarneeyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Baarneeyy/baarneeyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ver 0.2.0
+  -> stats widget
+  -> keyboard art
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+Here are some ideas for future:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
